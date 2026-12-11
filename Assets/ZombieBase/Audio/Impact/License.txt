@@ -1,0 +1,2 @@
+Kenney (www.kenney.nl) - CC0 1.0 public domain. Packs: Impact Sounds, RPG Audio, Sci-Fi Sounds, Interface Sounds.
+Mirrors: github.com/Boyquotes/kenney-impact-sounds-for-godot, kenney-rpg-audio-for-godot, kenney-sci-fi-sounds-for-godot; github.com/Calinou/kenney-interface-sounds

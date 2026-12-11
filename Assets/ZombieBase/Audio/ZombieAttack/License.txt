@@ -1,0 +1,2 @@
+"Zombies Sound Pack" by artisticdude - CC0 1.0 - https://opengameart.org/content/zombies-sound-pack
+Mirror: github.com/charliedavenport/FPS_Project (Assets/Sound/zombies). Split into Groan/Attack/Death by duration heuristic - listen and re-sort as needed.

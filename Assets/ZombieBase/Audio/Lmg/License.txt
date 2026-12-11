@@ -1,0 +1,3 @@
+The Free Firearm Sound Library (CC0) - https://opengameart.org/content/the-free-firearm-sound-library
+Mirror used: https://github.com/petroulacl/fps-asset-kit (sfx/firearm_sfx/Prepared SFX Library)
+Clips trimmed to one-shots and converted 96k/24-bit -> 48k/16-bit. License: CC0 1.0

@@ -1,0 +1,6 @@
+All CC0 (OpenGameArt, fetched via web.archive.org):
+- assaultriflereload1_0.wav, gunreload1.wav, shotguncock_0.wav: "Gun reload sounds" by springyspringo https://opengameart.org/content/gun-reload-sounds
+- reload.wav: "Handgun Reload Sound Effect" by zer0sol https://opengameart.org/content/handgun-reload-sound-effect
+- 4/5 Shell Reload, First Shell, Rack, Shell in Chamber, Subsequent Shells (.mp3): "Shotgun Reload Sound effects" by zer0sol https://opengameart.org/content/shotgun-reload-sound-effects
+- clipload1.wav, clipload2.wav, singlebullet1.wav: "Gun Reload Sound Effects" by bmaczero https://opengameart.org/content/gun-reload-sound-effects
+- metal_latch.ogg: Kenney RPG Audio (CC0)
